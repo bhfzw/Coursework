@@ -1,0 +1,117 @@
+2025-11-27 14:48:29.507 | WARN | Ошибка валидации токена: The input is not a valid base 64 encoded string.
+2025-11-27 14:48:29.537 | WARN | Ошибка валидации токена: The input is not a valid base 64 encoded string.
+2025-11-27 14:50:43.148 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 14:50:43.346 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 14:50:43.407 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 14:50:43.468 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 14:50:43.528 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 14:50:43.533 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 14:50:43.594 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 14:50:43.714 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 14:50:43.885 | WARN | Ошибка валидации токена: The input is not a valid base 64 encoded string.
+2025-11-27 14:50:43.892 | WARN | Ошибка валидации токена: The input is not a valid base 64 encoded string.
+2025-11-27 15:11:42.645 | WARN | Пароль найден в 3319 утечках!
+2025-11-27 15:11:44.133 | WARN | Пароль найден в 3319 утечках!
+2025-11-27 15:11:44.538 | WARN | Пароль найден в 3319 утечках!
+2025-11-27 15:11:46.580 | WARN | Пароль найден в 46658894 утечках!
+2025-11-27 15:11:48.634 | WARN | Пароль найден в 180041686 утечках!
+2025-11-27 15:11:49.661 | WARN | Пароль найден в 180041686 утечках!
+2025-11-27 15:11:52.336 | WARN | Пароль найден в 46658894 утечках!
+2025-11-27 15:27:17.839 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 15:27:58.706 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 15:30:40.517 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 15:58:54.805 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 15:58:55.128 | INFO | EVENT: login_failed | STATUS: failed | USER: anonymous | IP: 127.0.0.1 | RISK: 30
+2025-11-27 15:58:55.161 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 15:58:55.219 | INFO | EVENT: login_failed | STATUS: failed | USER: anonymous | IP: 127.0.0.1 | RISK: 30
+2025-11-27 15:58:55.241 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 15:58:55.275 | INFO | EVENT: login_failed | STATUS: failed | USER: anonymous | IP: 127.0.0.1 | RISK: 30
+2025-11-27 15:58:55.305 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 15:58:55.331 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 15:58:55.555 | INFO | EVENT: login | STATUS: success | USER: 414b9ff7-327b-4c8c-94a3-9943cc10694e | IP: 127.0.0.1 | RISK: 0
+2025-11-27 15:58:55.597 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 15:58:55.668 | INFO | EVENT: login | STATUS: success | USER: 558938f6-2feb-4fed-9f69-505b8c9116bc | IP: 127.0.0.1 | RISK: 0
+2025-11-27 21:18:24.873 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 21:18:25.150 | INFO | EVENT: login_failed | STATUS: failed | USER: anonymous | IP: 127.0.0.1 | RISK: 30
+2025-11-27 21:18:25.185 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 21:18:25.191 | INFO | EVENT: login_failed | STATUS: failed | USER: anonymous | IP: 127.0.0.1 | RISK: 30
+2025-11-27 21:18:25.216 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 21:18:25.281 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 21:18:25.323 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 21:18:25.488 | INFO | EVENT: login | STATUS: success | USER: 7ebba15f-c38a-499a-87f5-2df2bd54af63 | IP: 127.0.0.1 | RISK: 0
+2025-11-27 21:18:25.512 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 21:18:25.632 | INFO | EVENT: login | STATUS: success | USER: a1165bf2-2f8f-4a0c-bb6f-39d441177019 | IP: 127.0.0.1 | RISK: 0
+2025-11-27 21:20:31.469 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 21:20:31.669 | INFO | EVENT: login_failed | STATUS: failed | USER: anonymous | IP: 127.0.0.1 | RISK: 30
+2025-11-27 21:20:31.704 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 21:20:31.710 | INFO | EVENT: login_failed | STATUS: failed | USER: anonymous | IP: 127.0.0.1 | RISK: 30
+2025-11-27 21:20:31.733 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 21:20:31.770 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 21:20:31.800 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 21:20:31.944 | INFO | EVENT: login | STATUS: success | USER: 82828caf-f7c8-46f7-bd3e-46a286eb037b | IP: 127.0.0.1 | RISK: 0
+2025-11-27 21:20:31.973 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 21:20:32.044 | INFO | EVENT: login | STATUS: success | USER: 1446c3d2-84fb-4cce-89b1-99fce300af2e | IP: 127.0.0.1 | RISK: 0
+2025-11-27 21:21:20.072 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 21:21:20.272 | INFO | EVENT: login_failed | STATUS: failed | USER: anonymous | IP: 127.0.0.1 | RISK: 30
+2025-11-27 21:21:20.311 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 21:21:20.317 | INFO | EVENT: login_failed | STATUS: failed | USER: anonymous | IP: 127.0.0.1 | RISK: 30
+2025-11-27 21:21:20.345 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 21:21:20.379 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 21:21:20.413 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 21:21:20.560 | INFO | EVENT: login | STATUS: success | USER: 313831da-a45f-411a-88d1-b933d63b4236 | IP: 127.0.0.1 | RISK: 0
+2025-11-27 21:21:20.584 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 21:21:20.655 | INFO | EVENT: login | STATUS: success | USER: 92c53e82-6de1-4f5f-b976-c0c002e07b61 | IP: 127.0.0.1 | RISK: 0
+2025-11-27 21:22:24.134 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 21:22:24.465 | INFO | EVENT: login | STATUS: success | USER: fac1ca26-7c59-4897-9f4c-565181531199 | IP: 127.0.0.1 | RISK: 0
+2025-11-27 21:22:24.540 | INFO | EVENT: login | STATUS: success | USER: fac1ca26-7c59-4897-9f4c-565181531199 | IP: 127.0.0.1 | RISK: 0
+2025-11-27 21:22:30.513 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 21:22:30.718 | INFO | EVENT: login_failed | STATUS: failed | USER: anonymous | IP: 127.0.0.1 | RISK: 30
+2025-11-27 21:22:30.753 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 21:22:30.759 | INFO | EVENT: login_failed | STATUS: failed | USER: anonymous | IP: 127.0.0.1 | RISK: 30
+2025-11-27 21:22:30.781 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 21:22:30.923 | INFO | EVENT: login | STATUS: success | USER: 9b56f6c0-9476-4cb7-9f90-ede90b66c7da | IP: 127.0.0.1 | RISK: 0
+2025-11-27 21:22:30.993 | INFO | EVENT: login | STATUS: success | USER: 9b56f6c0-9476-4cb7-9f90-ede90b66c7da | IP: 127.0.0.1 | RISK: 0
+2025-11-27 21:22:31.016 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 21:22:31.040 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 21:22:31.110 | INFO | EVENT: login | STATUS: success | USER: 5110d4f0-b769-4d19-a647-10b1ce02b887 | IP: 127.0.0.1 | RISK: 0
+2025-11-27 21:22:31.130 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 21:22:31.199 | INFO | EVENT: login | STATUS: success | USER: a9c65617-8fc2-495f-8840-9326ade6876a | IP: 127.0.0.1 | RISK: 0
+2025-11-27 22:15:47.882 | WARN | Ошибка сети при запросе к HIBP: Connection reset
+2025-11-27 22:16:18.507 | WARN | Ошибка сети при запросе к HIBP: Connection reset
+2025-11-27 22:16:37.970 | WARN | Ошибка сети при запросе к HIBP: Connection reset
+2025-11-27 22:17:06.144 | WARN | Пароль найден в 3319 утечках!
+2025-11-27 22:17:07.336 | WARN | Пароль найден в 3319 утечках!
+2025-11-27 22:17:07.952 | WARN | Пароль найден в 3319 утечках!
+2025-11-27 22:17:08.741 | WARN | Пароль найден в 46658894 утечках!
+2025-11-27 22:17:10.345 | WARN | Пароль найден в 180041686 утечках!
+2025-11-27 22:17:11.216 | WARN | Пароль найден в 180041686 утечках!
+2025-11-27 22:17:13.909 | WARN | Пароль найден в 46658894 утечках!
+2025-11-27 22:19:40.433 | WARN | Ошибка валидации токена: The input is not a valid base 64 encoded string.
+2025-11-27 22:19:40.457 | WARN | Ошибка валидации токена: The input is not a valid base 64 encoded string.
+2025-11-27 22:19:52.456 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 22:19:52.637 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 22:19:52.705 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 22:19:52.765 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 22:19:52.827 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 22:19:52.829 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 22:19:52.889 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 22:19:53.009 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 22:20:22.348 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 22:20:22.591 | INFO | EVENT: login_failed | STATUS: failed | USER: anonymous | IP: 127.0.0.1 | RISK: 30
+2025-11-27 22:20:22.624 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 22:20:22.629 | INFO | EVENT: login_failed | STATUS: failed | USER: anonymous | IP: 127.0.0.1 | RISK: 30
+2025-11-27 22:20:22.651 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 22:20:22.825 | INFO | EVENT: login | STATUS: success | USER: db23f366-1965-4add-ad62-e1b64bc36212 | IP: 127.0.0.1 | RISK: 0
+2025-11-27 22:20:22.908 | INFO | EVENT: login | STATUS: success | USER: db23f366-1965-4add-ad62-e1b64bc36212 | IP: 127.0.0.1 | RISK: 0
+2025-11-27 22:20:22.927 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 22:20:22.949 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 22:20:23.017 | INFO | EVENT: login | STATUS: success | USER: 482499e8-9415-476d-9e66-d97f3e153d0c | IP: 127.0.0.1 | RISK: 0
+2025-11-27 22:20:23.036 | INFO | PasswordHasher инициализирован с cost factor: 10
+2025-11-27 22:20:23.104 | INFO | EVENT: login | STATUS: success | USER: 92dd3c05-599c-4546-b2bd-82de5be9b16e | IP: 127.0.0.1 | RISK: 0
+2025-11-27 22:20:37.936 | WARN | Пароль найден в 3319 утечках!
+2025-11-27 22:20:39.138 | WARN | Пароль найден в 3319 утечках!
+2025-11-27 22:20:39.835 | WARN | Пароль найден в 3319 утечках!
+2025-11-27 22:20:40.454 | WARN | Пароль найден в 46658894 утечках!
+2025-11-27 22:20:41.764 | WARN | Пароль найден в 180041686 утечках!
+2025-11-27 22:20:42.496 | WARN | Пароль найден в 180041686 утечках!
+2025-11-27 22:20:45.239 | WARN | Пароль найден в 46658894 утечках!

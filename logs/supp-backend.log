@@ -1,0 +1,483 @@
+2025-11-27 13:28:19.488 [main] INFO  ktor.application - Autoreload is disabled because the development mode is off.
+2025-11-27 13:28:19.753 [main] INFO  Application - ==============================================
+2025-11-27 13:28:19.754 [main] INFO  Application -   СУPP Backend - Запуск приложения
+2025-11-27 13:28:19.754 [main] INFO  Application -   Система Управления Парольной Политикой
+2025-11-27 13:28:19.754 [main] INFO  Application - ==============================================
+2025-11-27 13:28:19.754 [main] INFO  Application - Загрузка конфигурации...
+2025-11-27 13:28:19.755 [main] ERROR Application - Ошибка загрузки конфигурации: Property database.driver not found.
+io.ktor.server.config.ApplicationConfigurationException: Property database.driver not found.
+	at io.ktor.server.config.MapApplicationConfig.property(MapApplicationConfig.kt:55)
+	at com.supp.config.DatabaseConfig$Companion.load(AppConfig.kt:45)
+	at com.supp.config.AppConfig$Companion.load(AppConfig.kt:22)
+	at com.supp.ApplicationKt.module(Application.kt:42)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at kotlin.reflect.jvm.internal.calls.CallerImpl$Method.callMethod(CallerImpl.kt:97)
+	at kotlin.reflect.jvm.internal.calls.CallerImpl$Method$Static.call(CallerImpl.kt:106)
+	at kotlin.reflect.jvm.internal.KCallableImpl.callDefaultMethod$kotlin_reflection(KCallableImpl.kt:207)
+	at kotlin.reflect.jvm.internal.KCallableImpl.callBy(KCallableImpl.kt:112)
+	at io.ktor.server.engine.internal.CallableUtilsKt.callFunctionWithInjection(CallableUtils.kt:119)
+	at io.ktor.server.engine.internal.CallableUtilsKt.executeModuleFunction(CallableUtils.kt:36)
+	at io.ktor.server.engine.ApplicationEngineEnvironmentReloading$launchModuleByName$1.invoke(ApplicationEngineEnvironmentReloading.kt:332)
+	at io.ktor.server.engine.ApplicationEngineEnvironmentReloading$launchModuleByName$1.invoke(ApplicationEngineEnvironmentReloading.kt:331)
+	at io.ktor.server.engine.ApplicationEngineEnvironmentReloading.avoidingDoubleStartupFor(ApplicationEngineEnvironmentReloading.kt:356)
+	at io.ktor.server.engine.ApplicationEngineEnvironmentReloading.launchModuleByName(ApplicationEngineEnvironmentReloading.kt:331)
+	at io.ktor.server.engine.ApplicationEngineEnvironmentReloading.access$launchModuleByName(ApplicationEngineEnvironmentReloading.kt:32)
+	at io.ktor.server.engine.ApplicationEngineEnvironmentReloading$instantiateAndConfigureApplication$1.invoke(ApplicationEngineEnvironmentReloading.kt:319)
+	at io.ktor.server.engine.ApplicationEngineEnvironmentReloading$instantiateAndConfigureApplication$1.invoke(ApplicationEngineEnvironmentReloading.kt:310)
+	at io.ktor.server.engine.ApplicationEngineEnvironmentReloading.avoidingDoubleStartup(ApplicationEngineEnvironmentReloading.kt:338)
+	at io.ktor.server.engine.ApplicationEngineEnvironmentReloading.instantiateAndConfigureApplication(ApplicationEngineEnvironmentReloading.kt:310)
+	at io.ktor.server.engine.ApplicationEngineEnvironmentReloading.createApplication(ApplicationEngineEnvironmentReloading.kt:150)
+	at io.ktor.server.engine.ApplicationEngineEnvironmentReloading.start(ApplicationEngineEnvironmentReloading.kt:277)
+	at io.ktor.server.netty.NettyApplicationEngine.start(NettyApplicationEngine.kt:216)
+	at com.supp.ApplicationKt.main(Application.kt:26)
+2025-11-27 13:37:03.428 [main] INFO  Application - Autoreload is disabled because the development mode is off.
+2025-11-27 13:37:03.687 [main] INFO  Application - ==============================================
+2025-11-27 13:37:03.687 [main] INFO  Application -   СУPP Backend - Запуск приложения
+2025-11-27 13:37:03.687 [main] INFO  Application -   Система Управления Парольной Политикой
+2025-11-27 13:37:03.687 [main] INFO  Application - ==============================================
+2025-11-27 13:37:03.687 [main] INFO  Application - Загрузка конфигурации...
+2025-11-27 13:37:03.692 [main] INFO  Application - Конфигурация загружена успешно
+2025-11-27 13:37:03.692 [main] INFO  Application - Инициализация базы данных...
+2025-11-27 13:37:03.693 [main] INFO  com.supp.database.DatabaseFactory - Инициализация подключения к базе данных...
+2025-11-27 13:37:03.715 [main] INFO  com.zaxxer.hikari.HikariDataSource - SUPP-HikariPool - Starting...
+2025-11-27 13:37:04.786 [main] ERROR Application - Ошибка инициализации базы данных: Failed to initialize pool: Подсоединение по адресу localhost:5432 отклонено. Проверьте что хост и порт указаны правильно и что postmaster принимает TCP/IP-подсоединения.
+com.zaxxer.hikari.pool.HikariPool$PoolInitializationException: Failed to initialize pool: Подсоединение по адресу localhost:5432 отклонено. Проверьте что хост и порт указаны правильно и что postmaster принимает TCP/IP-подсоединения.
+	at com.zaxxer.hikari.pool.HikariPool.throwPoolInitializationException(HikariPool.java:584)
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:571)
+	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:98)
+	at com.zaxxer.hikari.HikariDataSource.<init>(HikariDataSource.java:80)
+	at com.supp.database.DatabaseFactory.init(DatabaseFactory.kt:58)
+	at com.supp.ApplicationKt.module(Application.kt:49)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at kotlin.reflect.jvm.internal.calls.CallerImpl$Method.callMethod(CallerImpl.kt:97)
+	at kotlin.reflect.jvm.internal.calls.CallerImpl$Method$Static.call(CallerImpl.kt:106)
+	at kotlin.reflect.jvm.internal.KCallableImpl.callDefaultMethod$kotlin_reflection(KCallableImpl.kt:207)
+	at kotlin.reflect.jvm.internal.KCallableImpl.callBy(KCallableImpl.kt:112)
+	at io.ktor.server.engine.internal.CallableUtilsKt.callFunctionWithInjection(CallableUtils.kt:119)
+	at io.ktor.server.engine.internal.CallableUtilsKt.executeModuleFunction(CallableUtils.kt:36)
+	at io.ktor.server.engine.ApplicationEngineEnvironmentReloading$launchModuleByName$1.invoke(ApplicationEngineEnvironmentReloading.kt:332)
+	at io.ktor.server.engine.ApplicationEngineEnvironmentReloading$launchModuleByName$1.invoke(ApplicationEngineEnvironmentReloading.kt:331)
+	at io.ktor.server.engine.ApplicationEngineEnvironmentReloading.avoidingDoubleStartupFor(ApplicationEngineEnvironmentReloading.kt:356)
+	at io.ktor.server.engine.ApplicationEngineEnvironmentReloading.launchModuleByName(ApplicationEngineEnvironmentReloading.kt:331)
+	at io.ktor.server.engine.ApplicationEngineEnvironmentReloading.access$launchModuleByName(ApplicationEngineEnvironmentReloading.kt:32)
+	at io.ktor.server.engine.ApplicationEngineEnvironmentReloading$instantiateAndConfigureApplication$1.invoke(ApplicationEngineEnvironmentReloading.kt:312)
+	at io.ktor.server.engine.ApplicationEngineEnvironmentReloading$instantiateAndConfigureApplication$1.invoke(ApplicationEngineEnvironmentReloading.kt:310)
+	at io.ktor.server.engine.ApplicationEngineEnvironmentReloading.avoidingDoubleStartup(ApplicationEngineEnvironmentReloading.kt:338)
+	at io.ktor.server.engine.ApplicationEngineEnvironmentReloading.instantiateAndConfigureApplication(ApplicationEngineEnvironmentReloading.kt:310)
+	at io.ktor.server.engine.ApplicationEngineEnvironmentReloading.createApplication(ApplicationEngineEnvironmentReloading.kt:150)
+	at io.ktor.server.engine.ApplicationEngineEnvironmentReloading.start(ApplicationEngineEnvironmentReloading.kt:277)
+	at io.ktor.server.netty.NettyApplicationEngine.start(NettyApplicationEngine.kt:216)
+	at io.ktor.server.netty.EngineMain.main(EngineMain.kt:23)
+	at com.supp.ApplicationKt.main(Application.kt:24)
+Caused by: org.postgresql.util.PSQLException: Подсоединение по адресу localhost:5432 отклонено. Проверьте что хост и порт указаны правильно и что postmaster принимает TCP/IP-подсоединения.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:346)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:54)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:273)
+	at org.postgresql.Driver.makeConnection(Driver.java:446)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:137)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:360)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:202)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:461)
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:550)
+	... 26 common frames omitted
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:682)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:759)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:243)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:98)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:136)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:262)
+	... 35 common frames omitted
+2025-11-27 15:58:53.820 [Test worker] INFO  c.supp.base.TestDatabaseInitializer - Инициализация тестовой базы данных H2...
+2025-11-27 15:58:53.945 [Test worker] INFO  c.supp.base.TestDatabaseInitializer - Создание схемы таблиц...
+2025-11-27 15:58:54.717 [Test worker] INFO  c.supp.base.TestDatabaseInitializer - Схема таблиц создана успешно
+2025-11-27 15:58:54.718 [Test worker] INFO  c.supp.base.TestDatabaseInitializer - Тестовая база данных инициализирована
+2025-11-27 15:58:55.019 [DefaultDispatcher-worker-1 @coroutine#2] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 8fa4d67c-a595-477f-b8e9-67c7850b01c6)
+2025-11-27 15:58:55.026 [Test worker @coroutine#3] INFO  com.supp.service.AuthService - Попытка регистрации: wrongpass@example.com
+2025-11-27 15:58:55.064 [Test worker @coroutine#3] WARN  com.supp.service.AuthService - Пароль не соответствует политике: [PasswordValidationError(code=CONTAINS_USER_INFO, message=Пароль не должен содержать ваше имя, email или другую персональную информацию)]
+2025-11-27 15:58:55.067 [Test worker @coroutine#3] INFO  com.supp.service.AuthService - Попытка входа: wrongpass@example.com
+2025-11-27 15:58:55.128 [Test worker @coroutine#3] WARN  com.supp.service.AuthService - Пользователь не найден: wrongpass@example.com
+2025-11-27 15:58:55.214 [DefaultDispatcher-worker-1 @coroutine#9] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 679bc04f-f803-466a-9eb5-d791b1950f38)
+2025-11-27 15:58:55.216 [Test worker @coroutine#10] INFO  com.supp.service.AuthService - Попытка входа: nonexistent@example.com
+2025-11-27 15:58:55.219 [Test worker @coroutine#10] WARN  com.supp.service.AuthService - Пользователь не найден: nonexistent@example.com
+2025-11-27 15:58:55.242 [DefaultDispatcher-worker-1 @coroutine#14] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 1b2c33c3-c9b5-4aa1-a817-8dac797edfc3)
+2025-11-27 15:58:55.268 [Test worker @coroutine#15] INFO  com.supp.service.AuthService - Попытка регистрации: logintest@example.com
+2025-11-27 15:58:55.271 [Test worker @coroutine#15] WARN  com.supp.service.AuthService - Пароль не соответствует политике: [PasswordValidationError(code=CONTAINS_USER_INFO, message=Пароль не должен содержать ваше имя, email или другую персональную информацию)]
+2025-11-27 15:58:55.272 [Test worker @coroutine#15] INFO  com.supp.service.AuthService - Попытка входа: logintest@example.com
+2025-11-27 15:58:55.275 [Test worker @coroutine#15] WARN  com.supp.service.AuthService - Пользователь не найден: logintest@example.com
+2025-11-27 15:58:55.306 [DefaultDispatcher-worker-1 @coroutine#21] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: a3789b5e-fbef-49e2-8d77-5230576456a7)
+2025-11-27 15:58:55.308 [Test worker @coroutine#22] INFO  com.supp.service.AuthService - Попытка регистрации: weakpass@example.com
+2025-11-27 15:58:55.311 [Test worker @coroutine#22] WARN  com.supp.service.AuthService - Пароль не соответствует политике: [PasswordValidationError(code=MIN_LENGTH, message=Пароль должен содержать минимум 8 символов), PasswordValidationError(code=REQUIRE_UPPERCASE, message=Пароль должен содержать хотя бы одну заглавную букву), PasswordValidationError(code=REQUIRE_NUMBERS, message=Пароль должен содержать хотя бы одну цифру), PasswordValidationError(code=REQUIRE_SPECIAL_CHARS, message=Пароль должен содержать хотя бы один специальный символ (!@#$%^&*()_+-=[]{}|;':",./<>?)), PasswordValidationError(code=CONTAINS_USER_INFO, message=Пароль не должен содержать ваше имя, email или другую персональную информацию)]
+2025-11-27 15:58:55.332 [DefaultDispatcher-worker-1 @coroutine#26] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 1f6cc766-b08b-43f4-bf58-d41e369c368c)
+2025-11-27 15:58:55.334 [Test worker @coroutine#27] INFO  com.supp.service.AuthService - Попытка регистрации: duplicate@example.com
+2025-11-27 15:58:55.342 [DefaultDispatcher-worker-1 @coroutine#31] INFO  com.supp.repository.UserRepository - Создан пользователь: duplicate@example.com (ID: 414b9ff7-327b-4c8c-94a3-9943cc10694e)
+2025-11-27 15:58:55.488 [DefaultDispatcher-worker-1 @coroutine#32] INFO  c.supp.repository.PasswordRepository - Создан пароль для пользователя: 414b9ff7-327b-4c8c-94a3-9943cc10694e
+2025-11-27 15:58:55.553 [DefaultDispatcher-worker-1 @coroutine#33] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 414b9ff7-327b-4c8c-94a3-9943cc10694e (ID: 60389f4e-c801-4db1-b40e-53418b85b269)
+2025-11-27 15:58:55.555 [Test worker @coroutine#27] INFO  com.supp.service.AuthService - Успешная регистрация: duplicate@example.com
+2025-11-27 15:58:55.573 [Test worker @coroutine#27] INFO  com.supp.service.AuthService - Попытка регистрации: duplicate@example.com
+2025-11-27 15:58:55.574 [Test worker @coroutine#27] WARN  com.supp.service.AuthService - Email уже зарегистрирован: duplicate@example.com
+2025-11-27 15:58:55.598 [DefaultDispatcher-worker-1 @coroutine#37] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 6a8e3070-654b-477d-afd3-efd291a14734)
+2025-11-27 15:58:55.600 [Test worker @coroutine#38] INFO  com.supp.service.AuthService - Попытка регистрации: newuser@example.com
+2025-11-27 15:58:55.603 [DefaultDispatcher-worker-1 @coroutine#42] INFO  com.supp.repository.UserRepository - Создан пользователь: newuser@example.com (ID: 558938f6-2feb-4fed-9f69-505b8c9116bc)
+2025-11-27 15:58:55.665 [DefaultDispatcher-worker-1 @coroutine#43] INFO  c.supp.repository.PasswordRepository - Создан пароль для пользователя: 558938f6-2feb-4fed-9f69-505b8c9116bc
+2025-11-27 15:58:55.667 [DefaultDispatcher-worker-1 @coroutine#44] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 558938f6-2feb-4fed-9f69-505b8c9116bc (ID: a1224e90-1b41-448c-9258-3242bcbb53d2)
+2025-11-27 15:58:55.669 [Test worker @coroutine#38] INFO  com.supp.service.AuthService - Успешная регистрация: newuser@example.com
+2025-11-27 16:05:48.042 [Test worker] INFO  c.supp.base.TestDatabaseInitializer - Инициализация тестовой базы данных H2...
+2025-11-27 16:05:48.046 [Test worker] INFO  com.supp.database.DatabaseFactory - Инициализация подключения к базе данных...
+2025-11-27 16:05:48.065 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - SUPP-HikariPool - Starting...
+2025-11-27 16:05:48.248 [Test worker] INFO  com.zaxxer.hikari.pool.HikariPool - SUPP-HikariPool - Added connection conn0: url=jdbc:h2:mem:test_db user=SA
+2025-11-27 16:05:48.250 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - SUPP-HikariPool - Start completed.
+2025-11-27 16:05:48.278 [Test worker] INFO  com.supp.database.DatabaseFactory - Подключение к базе данных установлено. Пул: 5 соединений
+2025-11-27 16:05:48.304 [Test worker] INFO  com.supp.database.DatabaseFactory - Проверка и создание таблиц базы данных...
+2025-11-27 16:05:48.870 [Test worker] INFO  com.supp.database.DatabaseFactory - Таблицы базы данных готовы
+2025-11-27 16:05:48.870 [Test worker] INFO  c.supp.base.TestDatabaseInitializer - Тестовая база данных инициализирована через DatabaseFactory
+2025-11-27 16:05:49.050 [DefaultDispatcher-worker-1 @coroutine#2] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 77ecd478-93e4-4c21-9dfd-370c7588cb11)
+2025-11-27 16:05:49.102 [DefaultDispatcher-worker-1 @coroutine#5] INFO  c.s.repository.DepartmentRepository - Создан отдел: Clean Test Dept (код: CLEAN001, ID: 4c26e4b7-326a-4482-858b-0815ea614884)
+2025-11-27 16:05:49.142 [DefaultDispatcher-worker-1 @coroutine#7] INFO  c.s.repository.DepartmentRepository - Создан отдел: IT Department (код: IT001, ID: 237a09c1-a79a-404b-908f-d37d7b72ec43)
+2025-11-27 16:05:49.147 [DefaultDispatcher-worker-1 @coroutine#8] INFO  com.supp.repository.UserRepository - Создан пользователь: test@example.com (ID: f365e139-f849-453f-b519-7f5bfeb8cf01)
+2025-11-27 16:06:05.230 [Test worker] INFO  c.supp.base.TestDatabaseInitializer - Инициализация тестовой базы данных H2...
+2025-11-27 16:06:05.233 [Test worker] INFO  com.supp.database.DatabaseFactory - Инициализация подключения к базе данных...
+2025-11-27 16:06:05.243 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - SUPP-HikariPool - Starting...
+2025-11-27 16:06:05.427 [Test worker] INFO  com.zaxxer.hikari.pool.HikariPool - SUPP-HikariPool - Added connection conn0: url=jdbc:h2:mem:test_db user=SA
+2025-11-27 16:06:05.428 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - SUPP-HikariPool - Start completed.
+2025-11-27 16:06:05.462 [Test worker] INFO  com.supp.database.DatabaseFactory - Подключение к базе данных установлено. Пул: 5 соединений
+2025-11-27 16:06:05.496 [Test worker] INFO  com.supp.database.DatabaseFactory - Проверка и создание таблиц базы данных...
+2025-11-27 16:06:05.984 [Test worker] INFO  com.supp.database.DatabaseFactory - Таблицы базы данных готовы
+2025-11-27 16:06:05.985 [Test worker] INFO  c.supp.base.TestDatabaseInitializer - Тестовая база данных инициализирована через DatabaseFactory
+2025-11-27 16:06:06.078 [DefaultDispatcher-worker-1 @coroutine#2] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 8768348a-deb1-4c66-af58-6e8a82abbc4b)
+2025-11-27 16:06:06.081 [DefaultDispatcher-worker-1 @coroutine#3] INFO  com.supp.repository.UserRepository - Создан пользователь: test@example.com (ID: a6fbaac1-9bc9-420a-9c10-305ae94654d1)
+2025-11-27 16:06:06.106 [DefaultDispatcher-worker-1 @coroutine#5] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: a6fbaac1-9bc9-420a-9c10-305ae94654d1 (ID: 8675bce9-ab75-4889-911b-415b2dc02528)
+2025-11-27 16:06:06.168 [DefaultDispatcher-worker-1 @coroutine#8] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 3f56ad03-8d7c-4b6c-af64-c0d4ff22d394)
+2025-11-27 16:06:06.170 [DefaultDispatcher-worker-1 @coroutine#9] INFO  com.supp.repository.UserRepository - Создан пользователь: test@example.com (ID: 5ae42bc9-707b-4579-baf2-b11f6e878128)
+2025-11-27 16:06:06.173 [DefaultDispatcher-worker-1 @coroutine#11] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 5ae42bc9-707b-4579-baf2-b11f6e878128 (ID: 26df6e0a-145f-4558-ba3b-e86ec55fc855)
+2025-11-27 16:06:06.175 [DefaultDispatcher-worker-1 @coroutine#12] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 5ae42bc9-707b-4579-baf2-b11f6e878128 (ID: e60b8d5f-f318-4845-8948-6575d1ea382e)
+2025-11-27 16:06:06.176 [DefaultDispatcher-worker-1 @coroutine#13] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 5ae42bc9-707b-4579-baf2-b11f6e878128 (ID: 29c3528c-bbb5-4269-8b51-5aff5f81756a)
+2025-11-27 16:06:06.177 [DefaultDispatcher-worker-1 @coroutine#14] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 5ae42bc9-707b-4579-baf2-b11f6e878128 (ID: 5ba49dc3-da13-48dc-9c91-7d6028999a96)
+2025-11-27 16:06:06.178 [DefaultDispatcher-worker-1 @coroutine#15] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 5ae42bc9-707b-4579-baf2-b11f6e878128 (ID: 690faaa2-6959-4c40-96a6-4e180607f656)
+2025-11-27 16:06:06.204 [DefaultDispatcher-worker-1 @coroutine#17] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: c1f95883-9a6d-4c38-a334-6c1c9398212b)
+2025-11-27 16:06:06.205 [DefaultDispatcher-worker-1 @coroutine#18] INFO  com.supp.repository.UserRepository - Создан пользователь: test@example.com (ID: d173299b-b6ec-4a76-b077-ada352b3c93f)
+2025-11-27 16:06:06.208 [DefaultDispatcher-worker-1 @coroutine#20] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: d173299b-b6ec-4a76-b077-ada352b3c93f (ID: 820abf06-ca36-4872-8eea-c132fbdb980a)
+2025-11-27 16:06:06.209 [DefaultDispatcher-worker-1 @coroutine#21] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: d173299b-b6ec-4a76-b077-ada352b3c93f (ID: 3d4db407-205b-4df8-9777-6aadb4612e92)
+2025-11-27 16:06:06.210 [DefaultDispatcher-worker-1 @coroutine#22] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: d173299b-b6ec-4a76-b077-ada352b3c93f (ID: c6947d94-9004-4773-8294-afe4bd35fe27)
+2025-11-27 16:06:06.211 [DefaultDispatcher-worker-1 @coroutine#23] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: d173299b-b6ec-4a76-b077-ada352b3c93f (ID: c1ae8af8-3754-4e08-be41-2ca3211af7c7)
+2025-11-27 16:06:06.238 [DefaultDispatcher-worker-1 @coroutine#26] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: dbff73de-1a68-4bc2-a753-abd7f04ae7d5)
+2025-11-27 16:06:06.240 [DefaultDispatcher-worker-1 @coroutine#27] INFO  com.supp.repository.UserRepository - Создан пользователь: test@example.com (ID: 5d2bf37d-6c2f-44b5-abd6-5287ed0708fd)
+2025-11-27 16:06:06.242 [DefaultDispatcher-worker-1 @coroutine#29] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 5d2bf37d-6c2f-44b5-abd6-5287ed0708fd (ID: 98bcead3-5a16-43c8-ac35-5e98831cde23)
+2025-11-27 16:06:06.243 [DefaultDispatcher-worker-1 @coroutine#30] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 5d2bf37d-6c2f-44b5-abd6-5287ed0708fd (ID: 026e9704-2dae-482b-bbc2-46e052e58201)
+2025-11-27 16:06:06.244 [DefaultDispatcher-worker-1 @coroutine#31] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 5d2bf37d-6c2f-44b5-abd6-5287ed0708fd (ID: 9c9fdb35-82f5-4b06-9428-807af7508f59)
+2025-11-27 16:06:06.254 [DefaultDispatcher-worker-1 @coroutine#32] INFO  c.supp.repository.SessionRepository - Деактивировано 3 сессий пользователя: 5d2bf37d-6c2f-44b5-abd6-5287ed0708fd
+2025-11-27 16:06:06.280 [DefaultDispatcher-worker-1 @coroutine#35] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: db213565-fa01-4348-8f20-5561dacb4bbb)
+2025-11-27 16:06:06.281 [DefaultDispatcher-worker-1 @coroutine#36] INFO  com.supp.repository.UserRepository - Создан пользователь: test@example.com (ID: 60fe05de-950b-458f-80d6-95fdcc31d673)
+2025-11-27 16:06:06.298 [DefaultDispatcher-worker-1 @coroutine#38] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 60fe05de-950b-458f-80d6-95fdcc31d673 (ID: 6b4dcec8-bca5-4171-93e6-1c796c15af08)
+2025-11-27 16:06:06.321 [DefaultDispatcher-worker-1 @coroutine#41] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 101e3fd4-8dfb-422f-9912-1db99176f0b1)
+2025-11-27 16:06:06.323 [DefaultDispatcher-worker-1 @coroutine#42] INFO  com.supp.repository.UserRepository - Создан пользователь: test@example.com (ID: 669fe5e3-c896-4af3-8120-a7dbed84f93e)
+2025-11-27 16:06:06.325 [DefaultDispatcher-worker-1 @coroutine#44] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 669fe5e3-c896-4af3-8120-a7dbed84f93e (ID: e4d8ed85-1621-48e8-bd79-c8366f4d207f)
+2025-11-27 16:06:06.346 [DefaultDispatcher-worker-1 @coroutine#46] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 32a19f46-9868-49df-ae56-eecfd07622ab)
+2025-11-27 16:06:06.353 [DefaultDispatcher-worker-3 @coroutine#47] INFO  com.supp.repository.UserRepository - Создан пользователь: test@example.com (ID: 16cf475e-4331-43b8-97c4-f5f15225e952)
+2025-11-27 16:06:06.360 [DefaultDispatcher-worker-3 @coroutine#49] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 16cf475e-4331-43b8-97c4-f5f15225e952 (ID: a9ee6f76-c51e-4acd-aa85-cd4bf91da32a)
+2025-11-27 16:06:06.390 [DefaultDispatcher-worker-3 @coroutine#52] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 1afb7de3-c125-4cab-8ed9-9b0f498f79d4)
+2025-11-27 16:06:06.392 [DefaultDispatcher-worker-3 @coroutine#53] INFO  com.supp.repository.UserRepository - Создан пользователь: test@example.com (ID: 179e3f11-fa01-447b-bc33-febc57dd9730)
+2025-11-27 16:06:06.396 [DefaultDispatcher-worker-3 @coroutine#55] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 179e3f11-fa01-447b-bc33-febc57dd9730 (ID: 1fe4cd29-dee0-476d-9c66-f0a30077c1a1)
+2025-11-27 16:06:06.400 [DefaultDispatcher-worker-3 @coroutine#56] INFO  c.supp.repository.SessionRepository - Удалена сессия: 1fe4cd29-dee0-476d-9c66-f0a30077c1a1
+2025-11-27 16:06:06.424 [DefaultDispatcher-worker-3 @coroutine#59] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: c5e7318c-dcab-4c67-b0d1-28d13fbdb4d4)
+2025-11-27 16:06:06.425 [DefaultDispatcher-worker-3 @coroutine#60] INFO  com.supp.repository.UserRepository - Создан пользователь: test@example.com (ID: 13b0a9ab-d8ae-4e34-bde5-11a2ea78321b)
+2025-11-27 16:06:06.427 [DefaultDispatcher-worker-3 @coroutine#62] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 13b0a9ab-d8ae-4e34-bde5-11a2ea78321b (ID: 429e9f25-398a-407b-a1c0-9a4525cbba61)
+2025-11-27 16:06:06.428 [DefaultDispatcher-worker-3 @coroutine#63] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 13b0a9ab-d8ae-4e34-bde5-11a2ea78321b (ID: 39e66327-af15-4f2d-a12d-a2e7f2c86d75)
+2025-11-27 16:06:06.446 [DefaultDispatcher-worker-3 @coroutine#66] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 63ed6665-a71c-44db-9177-e395609e70cf)
+2025-11-27 16:06:06.447 [DefaultDispatcher-worker-3 @coroutine#67] INFO  com.supp.repository.UserRepository - Создан пользователь: test@example.com (ID: f623cd6a-7abf-4f3b-98e0-fc587fb24cd8)
+2025-11-27 16:06:06.450 [DefaultDispatcher-worker-3 @coroutine#69] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: f623cd6a-7abf-4f3b-98e0-fc587fb24cd8 (ID: a201b3b5-7030-4f1b-a7f6-8de61001ca83)
+2025-11-27 16:06:06.452 [DefaultDispatcher-worker-3 @coroutine#70] INFO  c.supp.repository.SessionRepository - Деактивирована сессия: a201b3b5-7030-4f1b-a7f6-8de61001ca83
+2025-11-27 16:06:06.470 [DefaultDispatcher-worker-3 @coroutine#73] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 85dba4fa-4d0d-45a1-9a20-d872c7f83768)
+2025-11-27 16:06:06.471 [DefaultDispatcher-worker-3 @coroutine#74] INFO  com.supp.repository.UserRepository - Создан пользователь: test@example.com (ID: d4449087-6b54-45b9-947d-4261e7781664)
+2025-11-27 16:06:06.473 [DefaultDispatcher-worker-3 @coroutine#76] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: d4449087-6b54-45b9-947d-4261e7781664 (ID: 088b963e-5807-4c2a-9441-90bbb2961709)
+2025-11-27 16:06:06.491 [DefaultDispatcher-worker-3 @coroutine#79] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 3e58de34-8a6f-4a64-93d4-85453371680b)
+2025-11-27 16:06:06.492 [DefaultDispatcher-worker-3 @coroutine#80] INFO  com.supp.repository.UserRepository - Создан пользователь: test@example.com (ID: 5464e38b-ab64-4f22-bacd-cec11f609132)
+2025-11-27 16:06:06.510 [DefaultDispatcher-worker-3 @coroutine#84] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 14ee64ce-1349-45a2-a52e-7061e57b62fd)
+2025-11-27 16:06:06.511 [DefaultDispatcher-worker-3 @coroutine#85] INFO  com.supp.repository.UserRepository - Создан пользователь: test@example.com (ID: 1021613c-dabc-436a-90dc-79882e26dc89)
+2025-11-27 16:06:06.513 [DefaultDispatcher-worker-3 @coroutine#87] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 1021613c-dabc-436a-90dc-79882e26dc89 (ID: a9f5ff59-ed92-4206-9c3d-1807df9779e1)
+2025-11-27 21:18:23.924 [Test worker] INFO  c.supp.base.TestDatabaseInitializer - Инициализация тестовой базы данных H2...
+2025-11-27 21:18:23.931 [Test worker] INFO  com.supp.database.DatabaseFactory - Инициализация подключения к базе данных...
+2025-11-27 21:18:23.948 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - SUPP-HikariPool - Starting...
+2025-11-27 21:18:24.163 [Test worker] INFO  com.zaxxer.hikari.pool.HikariPool - SUPP-HikariPool - Added connection conn0: url=jdbc:h2:mem:test_db user=SA
+2025-11-27 21:18:24.164 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - SUPP-HikariPool - Start completed.
+2025-11-27 21:18:24.195 [Test worker] INFO  com.supp.database.DatabaseFactory - Подключение к базе данных установлено. Пул: 5 соединений
+2025-11-27 21:18:24.227 [Test worker] INFO  com.supp.database.DatabaseFactory - Проверка и создание таблиц базы данных...
+2025-11-27 21:18:24.742 [Test worker] INFO  com.supp.database.DatabaseFactory - Таблицы базы данных готовы
+2025-11-27 21:18:24.742 [Test worker] INFO  c.supp.base.TestDatabaseInitializer - Тестовая база данных инициализирована через DatabaseFactory
+2025-11-27 21:18:25.078 [DefaultDispatcher-worker-1 @coroutine#2] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 4ba35c25-ce33-46a1-b848-c6cbda96dfb0)
+2025-11-27 21:18:25.093 [Test worker @coroutine#3] INFO  com.supp.service.AuthService - Попытка регистрации: wrongpass@example.com
+2025-11-27 21:18:25.107 [Test worker @coroutine#3] WARN  com.supp.service.AuthService - Пароль не соответствует политике: [PasswordValidationError(code=CONTAINS_USER_INFO, message=Пароль не должен содержать ваше имя, email или другую персональную информацию)]
+2025-11-27 21:18:25.109 [Test worker @coroutine#3] INFO  com.supp.service.AuthService - Попытка входа: wrongpass@example.com
+2025-11-27 21:18:25.151 [Test worker @coroutine#3] WARN  com.supp.service.AuthService - Пользователь не найден: wrongpass@example.com
+2025-11-27 21:18:25.187 [DefaultDispatcher-worker-1 @coroutine#9] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 8bff3e07-37ca-4dea-8c3a-354326f0e85b)
+2025-11-27 21:18:25.189 [Test worker @coroutine#10] INFO  com.supp.service.AuthService - Попытка входа: nonexistent@example.com
+2025-11-27 21:18:25.191 [Test worker @coroutine#10] WARN  com.supp.service.AuthService - Пользователь не найден: nonexistent@example.com
+2025-11-27 21:18:25.218 [DefaultDispatcher-worker-1 @coroutine#14] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: b9fc8edc-0427-4f95-a7ce-148743caa104)
+2025-11-27 21:18:25.243 [Test worker @coroutine#15] INFO  com.supp.service.AuthService - Попытка регистрации: logintest@example.com
+2025-11-27 21:18:25.246 [Test worker @coroutine#15] WARN  com.supp.service.AuthService - Пароль не соответствует политике: [PasswordValidationError(code=CONTAINS_USER_INFO, message=Пароль не должен содержать ваше имя, email или другую персональную информацию)]
+2025-11-27 21:18:25.283 [DefaultDispatcher-worker-1 @coroutine#19] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 3ef3782c-f1dc-4a2c-8ef4-deebb5e3d10c)
+2025-11-27 21:18:25.297 [Test worker @coroutine#20] INFO  com.supp.service.AuthService - Попытка регистрации: weakpass@example.com
+2025-11-27 21:18:25.302 [Test worker @coroutine#20] WARN  com.supp.service.AuthService - Пароль не соответствует политике: [PasswordValidationError(code=MIN_LENGTH, message=Пароль должен содержать минимум 8 символов), PasswordValidationError(code=REQUIRE_UPPERCASE, message=Пароль должен содержать хотя бы одну заглавную букву), PasswordValidationError(code=REQUIRE_NUMBERS, message=Пароль должен содержать хотя бы одну цифру), PasswordValidationError(code=REQUIRE_SPECIAL_CHARS, message=Пароль должен содержать хотя бы один специальный символ (!@#$%^&*()_+-=[]{}|;':",./<>?)), PasswordValidationError(code=CONTAINS_USER_INFO, message=Пароль не должен содержать ваше имя, email или другую персональную информацию)]
+2025-11-27 21:18:25.325 [DefaultDispatcher-worker-1 @coroutine#24] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: b1a2b871-18ca-47c0-bd18-5af0f5c2500e)
+2025-11-27 21:18:25.327 [Test worker @coroutine#25] INFO  com.supp.service.AuthService - Попытка регистрации: duplicate@example.com
+2025-11-27 21:18:25.334 [DefaultDispatcher-worker-1 @coroutine#29] INFO  com.supp.repository.UserRepository - Создан пользователь: duplicate@example.com (ID: 7ebba15f-c38a-499a-87f5-2df2bd54af63)
+2025-11-27 21:18:25.459 [DefaultDispatcher-worker-1 @coroutine#30] INFO  c.supp.repository.PasswordRepository - Создан пароль для пользователя: 7ebba15f-c38a-499a-87f5-2df2bd54af63
+2025-11-27 21:18:25.487 [DefaultDispatcher-worker-1 @coroutine#31] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 7ebba15f-c38a-499a-87f5-2df2bd54af63 (ID: b5fa462f-ae20-4b79-80ff-dd208148b90c)
+2025-11-27 21:18:25.489 [Test worker @coroutine#25] INFO  com.supp.service.AuthService - Успешная регистрация: duplicate@example.com
+2025-11-27 21:18:25.491 [Test worker @coroutine#25] INFO  com.supp.service.AuthService - Попытка регистрации: duplicate@example.com
+2025-11-27 21:18:25.493 [Test worker @coroutine#25] WARN  com.supp.service.AuthService - Email уже зарегистрирован: duplicate@example.com
+2025-11-27 21:18:25.513 [DefaultDispatcher-worker-1 @coroutine#35] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 1b0912da-610e-48fc-8596-19597f8b87f2)
+2025-11-27 21:18:25.564 [Test worker @coroutine#36] INFO  com.supp.service.AuthService - Попытка регистрации: newuser@example.com
+2025-11-27 21:18:25.568 [DefaultDispatcher-worker-1 @coroutine#40] INFO  com.supp.repository.UserRepository - Создан пользователь: newuser@example.com (ID: a1165bf2-2f8f-4a0c-bb6f-39d441177019)
+2025-11-27 21:18:25.629 [DefaultDispatcher-worker-1 @coroutine#41] INFO  c.supp.repository.PasswordRepository - Создан пароль для пользователя: a1165bf2-2f8f-4a0c-bb6f-39d441177019
+2025-11-27 21:18:25.631 [DefaultDispatcher-worker-1 @coroutine#42] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: a1165bf2-2f8f-4a0c-bb6f-39d441177019 (ID: 2972d3cd-0585-4413-bb9c-0d8b280ab388)
+2025-11-27 21:18:25.632 [Test worker @coroutine#36] INFO  com.supp.service.AuthService - Успешная регистрация: newuser@example.com
+2025-11-27 21:20:30.698 [Test worker] INFO  c.supp.base.TestDatabaseInitializer - Инициализация тестовой базы данных H2...
+2025-11-27 21:20:30.702 [Test worker] INFO  com.supp.database.DatabaseFactory - Инициализация подключения к базе данных...
+2025-11-27 21:20:30.713 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - SUPP-HikariPool - Starting...
+2025-11-27 21:20:30.883 [Test worker] INFO  com.zaxxer.hikari.pool.HikariPool - SUPP-HikariPool - Added connection conn0: url=jdbc:h2:mem:test_db user=SA
+2025-11-27 21:20:30.885 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - SUPP-HikariPool - Start completed.
+2025-11-27 21:20:30.914 [Test worker] INFO  com.supp.database.DatabaseFactory - Подключение к базе данных установлено. Пул: 5 соединений
+2025-11-27 21:20:30.943 [Test worker] INFO  com.supp.database.DatabaseFactory - Проверка и создание таблиц базы данных...
+2025-11-27 21:20:31.413 [Test worker] INFO  com.supp.database.DatabaseFactory - Таблицы базы данных готовы
+2025-11-27 21:20:31.413 [Test worker] INFO  c.supp.base.TestDatabaseInitializer - Тестовая база данных инициализирована через DatabaseFactory
+2025-11-27 21:20:31.611 [DefaultDispatcher-worker-1 @coroutine#2] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 26665850-1a0d-457d-a9e8-9bb581abc442)
+2025-11-27 21:20:31.617 [Test worker @coroutine#3] INFO  com.supp.service.AuthService - Попытка регистрации: wrongpass@example.com
+2025-11-27 21:20:31.629 [Test worker @coroutine#3] WARN  com.supp.service.AuthService - Пароль не соответствует политике: [PasswordValidationError(code=CONTAINS_USER_INFO, message=Пароль не должен содержать ваше имя, email или другую персональную информацию)]
+2025-11-27 21:20:31.631 [Test worker @coroutine#3] INFO  com.supp.service.AuthService - Попытка входа: wrongpass@example.com
+2025-11-27 21:20:31.670 [Test worker @coroutine#3] WARN  com.supp.service.AuthService - Пользователь не найден: wrongpass@example.com
+2025-11-27 21:20:31.706 [DefaultDispatcher-worker-1 @coroutine#9] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: ce0453b3-e995-4734-aa01-f9e9d2977d83)
+2025-11-27 21:20:31.707 [Test worker @coroutine#10] INFO  com.supp.service.AuthService - Попытка входа: nonexistent@example.com
+2025-11-27 21:20:31.710 [Test worker @coroutine#10] WARN  com.supp.service.AuthService - Пользователь не найден: nonexistent@example.com
+2025-11-27 21:20:31.734 [DefaultDispatcher-worker-1 @coroutine#14] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 8e2c6a17-5a27-4f79-809f-ed752f9767c7)
+2025-11-27 21:20:31.736 [Test worker @coroutine#15] INFO  com.supp.service.AuthService - Попытка регистрации: logintest@example.com
+2025-11-27 21:20:31.738 [Test worker @coroutine#15] WARN  com.supp.service.AuthService - Пароль не соответствует политике: [PasswordValidationError(code=CONTAINS_USER_INFO, message=Пароль не должен содержать ваше имя, email или другую персональную информацию)]
+2025-11-27 21:20:31.772 [DefaultDispatcher-worker-1 @coroutine#19] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: eb9e65ec-3dc0-40cf-9701-e5208edc7192)
+2025-11-27 21:20:31.773 [Test worker @coroutine#20] INFO  com.supp.service.AuthService - Попытка регистрации: weakpass@example.com
+2025-11-27 21:20:31.779 [Test worker @coroutine#20] WARN  com.supp.service.AuthService - Пароль не соответствует политике: [PasswordValidationError(code=MIN_LENGTH, message=Пароль должен содержать минимум 8 символов), PasswordValidationError(code=REQUIRE_UPPERCASE, message=Пароль должен содержать хотя бы одну заглавную букву), PasswordValidationError(code=REQUIRE_NUMBERS, message=Пароль должен содержать хотя бы одну цифру), PasswordValidationError(code=REQUIRE_SPECIAL_CHARS, message=Пароль должен содержать хотя бы один специальный символ (!@#$%^&*()_+-=[]{}|;':",./<>?)), PasswordValidationError(code=CONTAINS_USER_INFO, message=Пароль не должен содержать ваше имя, email или другую персональную информацию)]
+2025-11-27 21:20:31.802 [DefaultDispatcher-worker-1 @coroutine#24] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 5c7c82f2-7209-424d-a72e-2e42c846122d)
+2025-11-27 21:20:31.803 [Test worker @coroutine#25] INFO  com.supp.service.AuthService - Попытка регистрации: duplicate@example.com
+2025-11-27 21:20:31.809 [DefaultDispatcher-worker-1 @coroutine#29] INFO  com.supp.repository.UserRepository - Создан пользователь: duplicate@example.com (ID: 82828caf-f7c8-46f7-bd3e-46a286eb037b)
+2025-11-27 21:20:31.921 [DefaultDispatcher-worker-1 @coroutine#30] INFO  c.supp.repository.PasswordRepository - Создан пароль для пользователя: 82828caf-f7c8-46f7-bd3e-46a286eb037b
+2025-11-27 21:20:31.943 [DefaultDispatcher-worker-1 @coroutine#31] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 82828caf-f7c8-46f7-bd3e-46a286eb037b (ID: e6424860-40cc-48d2-aa30-1ffbd00a8ed5)
+2025-11-27 21:20:31.946 [Test worker @coroutine#25] INFO  com.supp.service.AuthService - Успешная регистрация: duplicate@example.com
+2025-11-27 21:20:31.948 [Test worker @coroutine#25] INFO  com.supp.service.AuthService - Попытка регистрации: duplicate@example.com
+2025-11-27 21:20:31.950 [Test worker @coroutine#25] WARN  com.supp.service.AuthService - Email уже зарегистрирован: duplicate@example.com
+2025-11-27 21:20:31.975 [DefaultDispatcher-worker-1 @coroutine#35] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 690508ff-2e75-4028-b897-f7d3cee20229)
+2025-11-27 21:20:31.976 [Test worker @coroutine#36] INFO  com.supp.service.AuthService - Попытка регистрации: newuser@example.com
+2025-11-27 21:20:31.979 [DefaultDispatcher-worker-1 @coroutine#40] INFO  com.supp.repository.UserRepository - Создан пользователь: newuser@example.com (ID: 1446c3d2-84fb-4cce-89b1-99fce300af2e)
+2025-11-27 21:20:32.041 [DefaultDispatcher-worker-1 @coroutine#41] INFO  c.supp.repository.PasswordRepository - Создан пароль для пользователя: 1446c3d2-84fb-4cce-89b1-99fce300af2e
+2025-11-27 21:20:32.043 [DefaultDispatcher-worker-1 @coroutine#42] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 1446c3d2-84fb-4cce-89b1-99fce300af2e (ID: 0ad86c99-4238-4eaa-a548-3cfb64791aca)
+2025-11-27 21:20:32.044 [Test worker @coroutine#36] INFO  com.supp.service.AuthService - Успешная регистрация: newuser@example.com
+2025-11-27 21:21:19.319 [Test worker] INFO  c.supp.base.TestDatabaseInitializer - Инициализация тестовой базы данных H2...
+2025-11-27 21:21:19.322 [Test worker] INFO  com.supp.database.DatabaseFactory - Инициализация подключения к базе данных...
+2025-11-27 21:21:19.334 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - SUPP-HikariPool - Starting...
+2025-11-27 21:21:19.497 [Test worker] INFO  com.zaxxer.hikari.pool.HikariPool - SUPP-HikariPool - Added connection conn0: url=jdbc:h2:mem:test_db user=SA
+2025-11-27 21:21:19.499 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - SUPP-HikariPool - Start completed.
+2025-11-27 21:21:19.525 [Test worker] INFO  com.supp.database.DatabaseFactory - Подключение к базе данных установлено. Пул: 5 соединений
+2025-11-27 21:21:19.553 [Test worker] INFO  com.supp.database.DatabaseFactory - Проверка и создание таблиц базы данных...
+2025-11-27 21:21:20.016 [Test worker] INFO  com.supp.database.DatabaseFactory - Таблицы базы данных готовы
+2025-11-27 21:21:20.016 [Test worker] INFO  c.supp.base.TestDatabaseInitializer - Тестовая база данных инициализирована через DatabaseFactory
+2025-11-27 21:21:20.214 [DefaultDispatcher-worker-1 @coroutine#2] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: dba52bf5-cdfa-4c37-a9ea-4ef9261e5b1f)
+2025-11-27 21:21:20.220 [Test worker @coroutine#3] INFO  com.supp.service.AuthService - Попытка регистрации: wrongpass@example.com
+2025-11-27 21:21:20.232 [Test worker @coroutine#3] WARN  com.supp.service.AuthService - Пароль не соответствует политике: [PasswordValidationError(code=CONTAINS_USER_INFO, message=Пароль не должен содержать ваше имя, email или другую персональную информацию)]
+2025-11-27 21:21:20.234 [Test worker @coroutine#3] INFO  com.supp.service.AuthService - Попытка входа: wrongpass@example.com
+2025-11-27 21:21:20.273 [Test worker @coroutine#3] WARN  com.supp.service.AuthService - Пользователь не найден: wrongpass@example.com
+2025-11-27 21:21:20.312 [DefaultDispatcher-worker-1 @coroutine#9] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 1905102f-8216-4cd3-be2a-7fb78ea24cce)
+2025-11-27 21:21:20.314 [Test worker @coroutine#10] INFO  com.supp.service.AuthService - Попытка входа: nonexistent@example.com
+2025-11-27 21:21:20.318 [Test worker @coroutine#10] WARN  com.supp.service.AuthService - Пользователь не найден: nonexistent@example.com
+2025-11-27 21:21:20.347 [DefaultDispatcher-worker-1 @coroutine#14] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 03c27254-8ab4-4115-882f-8150886f7230)
+2025-11-27 21:21:20.348 [Test worker @coroutine#15] INFO  com.supp.service.AuthService - Попытка регистрации: logintest@example.com
+2025-11-27 21:21:20.350 [Test worker @coroutine#15] WARN  com.supp.service.AuthService - Пароль не соответствует политике: [PasswordValidationError(code=CONTAINS_USER_INFO, message=Пароль не должен содержать ваше имя, email или другую персональную информацию)]
+2025-11-27 21:21:20.381 [DefaultDispatcher-worker-1 @coroutine#19] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: dc7ea26a-09d8-47e1-9efa-2e6515edabe8)
+2025-11-27 21:21:20.384 [Test worker @coroutine#20] INFO  com.supp.service.AuthService - Попытка регистрации: weakpass@example.com
+2025-11-27 21:21:20.389 [Test worker @coroutine#20] WARN  com.supp.service.AuthService - Пароль не соответствует политике: [PasswordValidationError(code=MIN_LENGTH, message=Пароль должен содержать минимум 8 символов), PasswordValidationError(code=REQUIRE_UPPERCASE, message=Пароль должен содержать хотя бы одну заглавную букву), PasswordValidationError(code=REQUIRE_NUMBERS, message=Пароль должен содержать хотя бы одну цифру), PasswordValidationError(code=REQUIRE_SPECIAL_CHARS, message=Пароль должен содержать хотя бы один специальный символ (!@#$%^&*()_+-=[]{}|;':",./<>?)), PasswordValidationError(code=CONTAINS_USER_INFO, message=Пароль не должен содержать ваше имя, email или другую персональную информацию)]
+2025-11-27 21:21:20.415 [DefaultDispatcher-worker-1 @coroutine#24] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 3b4c2d1c-b1b6-4e21-bf7a-765c6069d117)
+2025-11-27 21:21:20.416 [Test worker @coroutine#25] INFO  com.supp.service.AuthService - Попытка регистрации: duplicate@example.com
+2025-11-27 21:21:20.425 [DefaultDispatcher-worker-1 @coroutine#29] INFO  com.supp.repository.UserRepository - Создан пользователь: duplicate@example.com (ID: 313831da-a45f-411a-88d1-b933d63b4236)
+2025-11-27 21:21:20.534 [DefaultDispatcher-worker-1 @coroutine#30] INFO  c.supp.repository.PasswordRepository - Создан пароль для пользователя: 313831da-a45f-411a-88d1-b933d63b4236
+2025-11-27 21:21:20.558 [DefaultDispatcher-worker-1 @coroutine#31] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 313831da-a45f-411a-88d1-b933d63b4236 (ID: e73735b7-0d88-4823-9e0c-fb223468abb9)
+2025-11-27 21:21:20.560 [Test worker @coroutine#25] INFO  com.supp.service.AuthService - Успешная регистрация: duplicate@example.com
+2025-11-27 21:21:20.562 [Test worker @coroutine#25] INFO  com.supp.service.AuthService - Попытка регистрации: duplicate@example.com
+2025-11-27 21:21:20.564 [Test worker @coroutine#25] WARN  com.supp.service.AuthService - Email уже зарегистрирован: duplicate@example.com
+2025-11-27 21:21:20.585 [DefaultDispatcher-worker-1 @coroutine#35] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 671dfe37-775f-451c-834b-37c6f5ccb6ee)
+2025-11-27 21:21:20.586 [Test worker @coroutine#36] INFO  com.supp.service.AuthService - Попытка регистрации: newuser@example.com
+2025-11-27 21:21:20.589 [DefaultDispatcher-worker-1 @coroutine#40] INFO  com.supp.repository.UserRepository - Создан пользователь: newuser@example.com (ID: 92c53e82-6de1-4f5f-b976-c0c002e07b61)
+2025-11-27 21:21:20.651 [DefaultDispatcher-worker-1 @coroutine#41] INFO  c.supp.repository.PasswordRepository - Создан пароль для пользователя: 92c53e82-6de1-4f5f-b976-c0c002e07b61
+2025-11-27 21:21:20.653 [DefaultDispatcher-worker-1 @coroutine#42] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 92c53e82-6de1-4f5f-b976-c0c002e07b61 (ID: 70ecc8d7-3788-43e2-ac59-6961903228c0)
+2025-11-27 21:21:20.655 [Test worker @coroutine#36] INFO  com.supp.service.AuthService - Успешная регистрация: newuser@example.com
+2025-11-27 21:22:23.379 [Test worker] INFO  c.supp.base.TestDatabaseInitializer - Инициализация тестовой базы данных H2...
+2025-11-27 21:22:23.383 [Test worker] INFO  com.supp.database.DatabaseFactory - Инициализация подключения к базе данных...
+2025-11-27 21:22:23.395 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - SUPP-HikariPool - Starting...
+2025-11-27 21:22:23.562 [Test worker] INFO  com.zaxxer.hikari.pool.HikariPool - SUPP-HikariPool - Added connection conn0: url=jdbc:h2:mem:test_db user=SA
+2025-11-27 21:22:23.563 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - SUPP-HikariPool - Start completed.
+2025-11-27 21:22:23.590 [Test worker] INFO  com.supp.database.DatabaseFactory - Подключение к базе данных установлено. Пул: 5 соединений
+2025-11-27 21:22:23.619 [Test worker] INFO  com.supp.database.DatabaseFactory - Проверка и создание таблиц базы данных...
+2025-11-27 21:22:24.077 [Test worker] INFO  com.supp.database.DatabaseFactory - Таблицы базы данных готовы
+2025-11-27 21:22:24.077 [Test worker] INFO  c.supp.base.TestDatabaseInitializer - Тестовая база данных инициализирована через DatabaseFactory
+2025-11-27 21:22:24.280 [DefaultDispatcher-worker-1 @coroutine#2] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 159bfa7c-7d1d-4988-9bbc-7df3469a2a0d)
+2025-11-27 21:22:24.286 [Test worker @coroutine#3] INFO  com.supp.service.AuthService - Попытка регистрации: logintest@example.com
+2025-11-27 21:22:24.302 [DefaultDispatcher-worker-1 @coroutine#7] INFO  com.supp.repository.UserRepository - Создан пользователь: logintest@example.com (ID: fac1ca26-7c59-4897-9f4c-565181531199)
+2025-11-27 21:22:24.407 [DefaultDispatcher-worker-1 @coroutine#8] INFO  c.supp.repository.PasswordRepository - Создан пароль для пользователя: fac1ca26-7c59-4897-9f4c-565181531199
+2025-11-27 21:22:24.427 [DefaultDispatcher-worker-1 @coroutine#9] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: fac1ca26-7c59-4897-9f4c-565181531199 (ID: 80a59e23-de0c-483a-b8e0-f8fa3c996096)
+2025-11-27 21:22:24.465 [Test worker @coroutine#3] INFO  com.supp.service.AuthService - Успешная регистрация: logintest@example.com
+2025-11-27 21:22:24.471 [Test worker @coroutine#3] INFO  com.supp.service.AuthService - Попытка входа: logintest@example.com
+2025-11-27 21:22:24.538 [DefaultDispatcher-worker-1 @coroutine#13] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: fac1ca26-7c59-4897-9f4c-565181531199 (ID: 9fc8aa13-55da-4168-9a87-f7743ed1433f)
+2025-11-27 21:22:24.540 [Test worker @coroutine#3] INFO  com.supp.service.AuthService - Успешный вход: logintest@example.com
+2025-11-27 21:22:29.776 [Test worker] INFO  c.supp.base.TestDatabaseInitializer - Инициализация тестовой базы данных H2...
+2025-11-27 21:22:29.779 [Test worker] INFO  com.supp.database.DatabaseFactory - Инициализация подключения к базе данных...
+2025-11-27 21:22:29.791 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - SUPP-HikariPool - Starting...
+2025-11-27 21:22:29.953 [Test worker] INFO  com.zaxxer.hikari.pool.HikariPool - SUPP-HikariPool - Added connection conn0: url=jdbc:h2:mem:test_db user=SA
+2025-11-27 21:22:29.955 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - SUPP-HikariPool - Start completed.
+2025-11-27 21:22:29.981 [Test worker] INFO  com.supp.database.DatabaseFactory - Подключение к базе данных установлено. Пул: 5 соединений
+2025-11-27 21:22:30.006 [Test worker] INFO  com.supp.database.DatabaseFactory - Проверка и создание таблиц базы данных...
+2025-11-27 21:22:30.456 [Test worker] INFO  com.supp.database.DatabaseFactory - Таблицы базы данных готовы
+2025-11-27 21:22:30.456 [Test worker] INFO  c.supp.base.TestDatabaseInitializer - Тестовая база данных инициализирована через DatabaseFactory
+2025-11-27 21:22:30.659 [DefaultDispatcher-worker-1 @coroutine#2] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: a8dd4dba-883d-497a-aa28-c205db3f1010)
+2025-11-27 21:22:30.664 [Test worker @coroutine#3] INFO  com.supp.service.AuthService - Попытка регистрации: wrongpass@example.com
+2025-11-27 21:22:30.676 [Test worker @coroutine#3] WARN  com.supp.service.AuthService - Пароль не соответствует политике: [PasswordValidationError(code=CONTAINS_USER_INFO, message=Пароль не должен содержать ваше имя, email или другую персональную информацию)]
+2025-11-27 21:22:30.678 [Test worker @coroutine#3] INFO  com.supp.service.AuthService - Попытка входа: wrongpass@example.com
+2025-11-27 21:22:30.719 [Test worker @coroutine#3] WARN  com.supp.service.AuthService - Пользователь не найден: wrongpass@example.com
+2025-11-27 21:22:30.755 [DefaultDispatcher-worker-1 @coroutine#9] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: b86b13d7-d3f4-4f84-b00e-215af585ef62)
+2025-11-27 21:22:30.757 [Test worker @coroutine#10] INFO  com.supp.service.AuthService - Попытка входа: nonexistent@example.com
+2025-11-27 21:22:30.759 [Test worker @coroutine#10] WARN  com.supp.service.AuthService - Пользователь не найден: nonexistent@example.com
+2025-11-27 21:22:30.783 [DefaultDispatcher-worker-1 @coroutine#14] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: cc6e2d13-a6f6-413a-abaa-ad52818a2bd5)
+2025-11-27 21:22:30.784 [Test worker @coroutine#15] INFO  com.supp.service.AuthService - Попытка регистрации: logintest@example.com
+2025-11-27 21:22:30.790 [DefaultDispatcher-worker-1 @coroutine#19] INFO  com.supp.repository.UserRepository - Создан пользователь: logintest@example.com (ID: 9b56f6c0-9476-4cb7-9f90-ede90b66c7da)
+2025-11-27 21:22:30.893 [DefaultDispatcher-worker-1 @coroutine#20] INFO  c.supp.repository.PasswordRepository - Создан пароль для пользователя: 9b56f6c0-9476-4cb7-9f90-ede90b66c7da
+2025-11-27 21:22:30.921 [DefaultDispatcher-worker-1 @coroutine#21] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 9b56f6c0-9476-4cb7-9f90-ede90b66c7da (ID: 4277881d-a24e-4a23-991f-7f2d2ef375fb)
+2025-11-27 21:22:30.923 [Test worker @coroutine#15] INFO  com.supp.service.AuthService - Успешная регистрация: logintest@example.com
+2025-11-27 21:22:30.925 [Test worker @coroutine#15] INFO  com.supp.service.AuthService - Попытка входа: logintest@example.com
+2025-11-27 21:22:30.991 [DefaultDispatcher-worker-1 @coroutine#25] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 9b56f6c0-9476-4cb7-9f90-ede90b66c7da (ID: 05780009-d40d-4b2c-9313-a8418c4a55eb)
+2025-11-27 21:22:30.993 [Test worker @coroutine#15] INFO  com.supp.service.AuthService - Успешный вход: logintest@example.com
+2025-11-27 21:22:31.017 [DefaultDispatcher-worker-1 @coroutine#28] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: ce278772-b964-47b6-83f5-ff85e2f113fe)
+2025-11-27 21:22:31.018 [Test worker @coroutine#29] INFO  com.supp.service.AuthService - Попытка регистрации: weakpass@example.com
+2025-11-27 21:22:31.020 [Test worker @coroutine#29] WARN  com.supp.service.AuthService - Пароль не соответствует политике: [PasswordValidationError(code=MIN_LENGTH, message=Пароль должен содержать минимум 8 символов), PasswordValidationError(code=REQUIRE_UPPERCASE, message=Пароль должен содержать хотя бы одну заглавную букву), PasswordValidationError(code=REQUIRE_NUMBERS, message=Пароль должен содержать хотя бы одну цифру), PasswordValidationError(code=REQUIRE_SPECIAL_CHARS, message=Пароль должен содержать хотя бы один специальный символ (!@#$%^&*()_+-=[]{}|;':",./<>?)), PasswordValidationError(code=CONTAINS_USER_INFO, message=Пароль не должен содержать ваше имя, email или другую персональную информацию)]
+2025-11-27 21:22:31.041 [DefaultDispatcher-worker-1 @coroutine#33] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 86610e26-3a3a-4f16-a374-86f81c261119)
+2025-11-27 21:22:31.042 [Test worker @coroutine#34] INFO  com.supp.service.AuthService - Попытка регистрации: duplicate@example.com
+2025-11-27 21:22:31.045 [DefaultDispatcher-worker-1 @coroutine#38] INFO  com.supp.repository.UserRepository - Создан пользователь: duplicate@example.com (ID: 5110d4f0-b769-4d19-a647-10b1ce02b887)
+2025-11-27 21:22:31.107 [DefaultDispatcher-worker-1 @coroutine#39] INFO  c.supp.repository.PasswordRepository - Создан пароль для пользователя: 5110d4f0-b769-4d19-a647-10b1ce02b887
+2025-11-27 21:22:31.109 [DefaultDispatcher-worker-1 @coroutine#40] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 5110d4f0-b769-4d19-a647-10b1ce02b887 (ID: 1c814087-c8ca-480d-928c-a530de1e08a7)
+2025-11-27 21:22:31.111 [Test worker @coroutine#34] INFO  com.supp.service.AuthService - Успешная регистрация: duplicate@example.com
+2025-11-27 21:22:31.111 [Test worker @coroutine#34] INFO  com.supp.service.AuthService - Попытка регистрации: duplicate@example.com
+2025-11-27 21:22:31.112 [Test worker @coroutine#34] WARN  com.supp.service.AuthService - Email уже зарегистрирован: duplicate@example.com
+2025-11-27 21:22:31.131 [DefaultDispatcher-worker-1 @coroutine#44] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 3d954f4e-4644-46bc-bc03-f32cbdbf1fcd)
+2025-11-27 21:22:31.132 [Test worker @coroutine#45] INFO  com.supp.service.AuthService - Попытка регистрации: newuser@example.com
+2025-11-27 21:22:31.135 [DefaultDispatcher-worker-1 @coroutine#49] INFO  com.supp.repository.UserRepository - Создан пользователь: newuser@example.com (ID: a9c65617-8fc2-495f-8840-9326ade6876a)
+2025-11-27 21:22:31.197 [DefaultDispatcher-worker-1 @coroutine#50] INFO  c.supp.repository.PasswordRepository - Создан пароль для пользователя: a9c65617-8fc2-495f-8840-9326ade6876a
+2025-11-27 21:22:31.198 [DefaultDispatcher-worker-1 @coroutine#51] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: a9c65617-8fc2-495f-8840-9326ade6876a (ID: df7a59b7-f357-4728-93ed-e8e45f51c5ad)
+2025-11-27 21:22:31.199 [Test worker @coroutine#45] INFO  com.supp.service.AuthService - Успешная регистрация: newuser@example.com
+2025-11-27 22:10:26.289 [Test worker] INFO  c.supp.base.TestDatabaseInitializer - Инициализация тестовой базы данных H2...
+2025-11-27 22:10:26.325 [Test worker] INFO  com.supp.database.DatabaseFactory - Инициализация подключения к базе данных...
+2025-11-27 22:10:26.341 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - SUPP-HikariPool - Starting...
+2025-11-27 22:10:26.539 [Test worker] INFO  com.zaxxer.hikari.pool.HikariPool - SUPP-HikariPool - Added connection conn0: url=jdbc:h2:mem:test_db user=SA
+2025-11-27 22:10:26.542 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - SUPP-HikariPool - Start completed.
+2025-11-27 22:10:26.574 [Test worker] INFO  com.supp.database.DatabaseFactory - Подключение к базе данных установлено. Пул: 5 соединений
+2025-11-27 22:10:26.605 [Test worker] INFO  com.supp.database.DatabaseFactory - Проверка и создание таблиц базы данных...
+2025-11-27 22:10:27.107 [Test worker] INFO  com.supp.database.DatabaseFactory - Таблицы базы данных готовы
+2025-11-27 22:10:27.107 [Test worker] INFO  c.supp.base.TestDatabaseInitializer - Тестовая база данных инициализирована через DatabaseFactory
+2025-11-27 22:10:27.274 [DefaultDispatcher-worker-1 @coroutine#2] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 0243982b-2137-4f71-b7a3-8c91adfd14e1)
+2025-11-27 22:10:27.321 [DefaultDispatcher-worker-1 @coroutine#5] INFO  c.s.repository.DepartmentRepository - Создан отдел: Clean Test Dept (код: CLEAN001, ID: 954988a3-46ec-4b46-aa9f-808c4b56927f)
+2025-11-27 22:10:27.352 [DefaultDispatcher-worker-1 @coroutine#7] INFO  c.s.repository.DepartmentRepository - Создан отдел: IT Department (код: IT001, ID: 67f1cbc1-7805-4be5-9751-55b899be34db)
+2025-11-27 22:10:27.356 [DefaultDispatcher-worker-1 @coroutine#8] INFO  com.supp.repository.UserRepository - Создан пользователь: test@example.com (ID: e2a8dce7-7cf8-404b-a36a-d4b7fda4a1b8)
+2025-11-27 22:10:27.405 [DefaultDispatcher-worker-1 @coroutine#11] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: fd9d4525-9a2a-4a78-aebc-b466c1f86160)
+2025-11-27 22:10:27.407 [DefaultDispatcher-worker-1 @coroutine#12] INFO  com.supp.repository.UserRepository - Создан пользователь: test@example.com (ID: 56af5e15-aab0-4e21-8d00-79a1bdc56ef3)
+2025-11-27 22:10:27.446 [DefaultDispatcher-worker-1 @coroutine#14] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 56af5e15-aab0-4e21-8d00-79a1bdc56ef3 (ID: a8a8a5a6-d422-4da5-8d15-20b3f8892df0)
+2025-11-27 22:10:27.471 [DefaultDispatcher-worker-1 @coroutine#17] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: d1e01dbe-3729-41a8-8449-0035ad6a9f3c)
+2025-11-27 22:10:27.472 [DefaultDispatcher-worker-1 @coroutine#18] INFO  com.supp.repository.UserRepository - Создан пользователь: test@example.com (ID: fb81a41f-786e-40b8-ac3c-a1410cab71f4)
+2025-11-27 22:10:27.476 [DefaultDispatcher-worker-1 @coroutine#20] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: fb81a41f-786e-40b8-ac3c-a1410cab71f4 (ID: 0ad794ee-dae1-4aa0-a905-325df46777a9)
+2025-11-27 22:10:27.478 [DefaultDispatcher-worker-1 @coroutine#21] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: fb81a41f-786e-40b8-ac3c-a1410cab71f4 (ID: 383b9b6d-bd95-4fc1-93b2-851ef35918a6)
+2025-11-27 22:10:27.479 [DefaultDispatcher-worker-1 @coroutine#22] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: fb81a41f-786e-40b8-ac3c-a1410cab71f4 (ID: adf2b55f-5e68-4289-931b-851d9246360e)
+2025-11-27 22:10:27.480 [DefaultDispatcher-worker-1 @coroutine#23] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: fb81a41f-786e-40b8-ac3c-a1410cab71f4 (ID: 6dabc52e-a04e-488f-8409-f1fee1e8740c)
+2025-11-27 22:10:27.481 [DefaultDispatcher-worker-1 @coroutine#24] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: fb81a41f-786e-40b8-ac3c-a1410cab71f4 (ID: 129431b6-ee8d-4af8-831d-222e67a1dc65)
+2025-11-27 22:10:27.504 [DefaultDispatcher-worker-1 @coroutine#26] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: be639457-a840-4307-b216-c5006790c80f)
+2025-11-27 22:10:27.505 [DefaultDispatcher-worker-1 @coroutine#27] INFO  com.supp.repository.UserRepository - Создан пользователь: test@example.com (ID: ba076778-99cc-4178-939e-0358a29a9d10)
+2025-11-27 22:10:27.520 [DefaultDispatcher-worker-1 @coroutine#29] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: ba076778-99cc-4178-939e-0358a29a9d10 (ID: 562fce8f-78cc-4733-8343-0d34e28d6b7b)
+2025-11-27 22:10:27.522 [DefaultDispatcher-worker-1 @coroutine#30] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: ba076778-99cc-4178-939e-0358a29a9d10 (ID: b73080f5-6dcd-4c79-a9a1-42f162a2ef0f)
+2025-11-27 22:10:27.523 [DefaultDispatcher-worker-1 @coroutine#31] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: ba076778-99cc-4178-939e-0358a29a9d10 (ID: 83a4429b-6514-4558-9a75-e1278f57f90a)
+2025-11-27 22:10:27.524 [DefaultDispatcher-worker-1 @coroutine#32] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: ba076778-99cc-4178-939e-0358a29a9d10 (ID: 24177736-4d91-459b-8205-5f46b84a4672)
+2025-11-27 22:10:27.551 [DefaultDispatcher-worker-1 @coroutine#35] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 71b5632b-2ea0-475f-9cee-d499b32099ee)
+2025-11-27 22:10:27.552 [DefaultDispatcher-worker-1 @coroutine#36] INFO  com.supp.repository.UserRepository - Создан пользователь: test@example.com (ID: dfdffb0b-ce27-4067-9134-f3925ba196ad)
+2025-11-27 22:10:27.556 [DefaultDispatcher-worker-1 @coroutine#38] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: dfdffb0b-ce27-4067-9134-f3925ba196ad (ID: e9946137-1cfb-41a6-a655-336bc705516f)
+2025-11-27 22:10:27.557 [DefaultDispatcher-worker-1 @coroutine#39] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: dfdffb0b-ce27-4067-9134-f3925ba196ad (ID: dffe243c-4fd5-43b5-8642-77a47e50f588)
+2025-11-27 22:10:27.558 [DefaultDispatcher-worker-1 @coroutine#40] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: dfdffb0b-ce27-4067-9134-f3925ba196ad (ID: faeafbb4-cd92-4f49-b4ae-dad84ab78ff6)
+2025-11-27 22:10:27.567 [DefaultDispatcher-worker-1 @coroutine#41] INFO  c.supp.repository.SessionRepository - Деактивировано 3 сессий пользователя: dfdffb0b-ce27-4067-9134-f3925ba196ad
+2025-11-27 22:10:27.590 [DefaultDispatcher-worker-1 @coroutine#44] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: dc8891ce-8407-466b-816a-0a7f7fdcfd8d)
+2025-11-27 22:10:27.591 [DefaultDispatcher-worker-1 @coroutine#45] INFO  com.supp.repository.UserRepository - Создан пользователь: test@example.com (ID: e99cd15e-0104-4de5-a544-fa39f2c6aaeb)
+2025-11-27 22:10:27.593 [DefaultDispatcher-worker-1 @coroutine#47] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: e99cd15e-0104-4de5-a544-fa39f2c6aaeb (ID: a1842f18-7d57-4ed8-b024-e9891644e79b)
+2025-11-27 22:10:27.615 [DefaultDispatcher-worker-1 @coroutine#50] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: fe7c5a78-b7bd-4de5-8ea3-3c89ef3ff841)
+2025-11-27 22:10:27.616 [DefaultDispatcher-worker-1 @coroutine#51] INFO  com.supp.repository.UserRepository - Создан пользователь: test@example.com (ID: d0dcaf17-490d-4ad3-9360-6dff6da437ef)
+2025-11-27 22:10:27.619 [DefaultDispatcher-worker-1 @coroutine#53] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: d0dcaf17-490d-4ad3-9360-6dff6da437ef (ID: 84209028-caf8-4b2b-99ea-e4755bd89e28)
+2025-11-27 22:10:27.637 [DefaultDispatcher-worker-1 @coroutine#55] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 6478b05f-0890-4186-9ee9-b0345a81614b)
+2025-11-27 22:10:27.639 [DefaultDispatcher-worker-1 @coroutine#56] INFO  com.supp.repository.UserRepository - Создан пользователь: test@example.com (ID: 45308368-f026-42d0-93c1-ef9ab8a1fca6)
+2025-11-27 22:10:27.641 [DefaultDispatcher-worker-1 @coroutine#58] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 45308368-f026-42d0-93c1-ef9ab8a1fca6 (ID: 1204039e-4127-487b-a9b1-79d90fb203a3)
+2025-11-27 22:10:27.663 [DefaultDispatcher-worker-1 @coroutine#61] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 962a736b-b333-483b-a85f-939aee24b65d)
+2025-11-27 22:10:27.665 [DefaultDispatcher-worker-1 @coroutine#62] INFO  com.supp.repository.UserRepository - Создан пользователь: test@example.com (ID: 45c438dd-0e0c-4081-a73a-512212cb3c5c)
+2025-11-27 22:10:27.668 [DefaultDispatcher-worker-1 @coroutine#64] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 45c438dd-0e0c-4081-a73a-512212cb3c5c (ID: 096ef17f-37fa-4526-b61a-6840bec62bd9)
+2025-11-27 22:10:27.672 [DefaultDispatcher-worker-1 @coroutine#65] INFO  c.supp.repository.SessionRepository - Удалена сессия: 096ef17f-37fa-4526-b61a-6840bec62bd9
+2025-11-27 22:10:27.692 [DefaultDispatcher-worker-1 @coroutine#68] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 34fc31cf-06e4-45cf-b1f7-bc0f9be3aa3c)
+2025-11-27 22:10:27.693 [DefaultDispatcher-worker-1 @coroutine#69] INFO  com.supp.repository.UserRepository - Создан пользователь: test@example.com (ID: 70c50bfd-e172-4ae1-b4b0-6841fcf96762)
+2025-11-27 22:10:27.696 [DefaultDispatcher-worker-1 @coroutine#71] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 70c50bfd-e172-4ae1-b4b0-6841fcf96762 (ID: f57a2df0-4ca5-41f0-8012-6aec07d8d2a0)
+2025-11-27 22:10:27.697 [DefaultDispatcher-worker-1 @coroutine#72] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 70c50bfd-e172-4ae1-b4b0-6841fcf96762 (ID: c28a05a8-d5f9-413c-a85b-e0322870b82b)
+2025-11-27 22:10:27.718 [DefaultDispatcher-worker-1 @coroutine#75] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 1eca3efe-42af-4677-a963-85329fe7ed52)
+2025-11-27 22:10:27.719 [DefaultDispatcher-worker-1 @coroutine#76] INFO  com.supp.repository.UserRepository - Создан пользователь: test@example.com (ID: 42c6290b-bac0-444c-b79c-c3d12df46081)
+2025-11-27 22:10:27.723 [DefaultDispatcher-worker-1 @coroutine#78] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 42c6290b-bac0-444c-b79c-c3d12df46081 (ID: a261ab0b-46f9-4a38-88ef-1bd8ad6b1d5c)
+2025-11-27 22:10:27.726 [DefaultDispatcher-worker-1 @coroutine#79] INFO  c.supp.repository.SessionRepository - Деактивирована сессия: a261ab0b-46f9-4a38-88ef-1bd8ad6b1d5c
+2025-11-27 22:10:27.744 [DefaultDispatcher-worker-1 @coroutine#82] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 27e625ec-873f-4403-adc4-56d6f0ae54ba)
+2025-11-27 22:10:27.745 [DefaultDispatcher-worker-1 @coroutine#83] INFO  com.supp.repository.UserRepository - Создан пользователь: test@example.com (ID: abbc7fce-8af7-4418-8210-4d8f1eeedf68)
+2025-11-27 22:10:27.749 [DefaultDispatcher-worker-1 @coroutine#85] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: abbc7fce-8af7-4418-8210-4d8f1eeedf68 (ID: 6f447d1c-e764-4567-9c41-8f4d4c0dba8e)
+2025-11-27 22:10:27.769 [DefaultDispatcher-worker-1 @coroutine#88] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: bbd4477c-c72e-4706-adda-7b0fd316dba1)
+2025-11-27 22:10:27.770 [DefaultDispatcher-worker-1 @coroutine#89] INFO  com.supp.repository.UserRepository - Создан пользователь: test@example.com (ID: 30d48766-5fe3-49a0-8264-3413e4315127)
+2025-11-27 22:10:27.787 [DefaultDispatcher-worker-1 @coroutine#93] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: cce2b04b-4ccf-489c-a3d7-33f7a523922f)
+2025-11-27 22:10:27.788 [DefaultDispatcher-worker-1 @coroutine#94] INFO  com.supp.repository.UserRepository - Создан пользователь: test@example.com (ID: af029c90-96db-4c01-bc3f-01e0ffae8fe0)
+2025-11-27 22:10:27.791 [DefaultDispatcher-worker-1 @coroutine#96] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: af029c90-96db-4c01-bc3f-01e0ffae8fe0 (ID: 07d72f4b-5be7-4bde-9ebe-b856f7571d3f)
+2025-11-27 22:20:21.630 [Test worker] INFO  c.supp.base.TestDatabaseInitializer - Инициализация тестовой базы данных H2...
+2025-11-27 22:20:21.634 [Test worker] INFO  com.supp.database.DatabaseFactory - Инициализация подключения к базе данных...
+2025-11-27 22:20:21.645 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - SUPP-HikariPool - Starting...
+2025-11-27 22:20:21.798 [Test worker] INFO  com.zaxxer.hikari.pool.HikariPool - SUPP-HikariPool - Added connection conn0: url=jdbc:h2:mem:test_db user=SA
+2025-11-27 22:20:21.800 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - SUPP-HikariPool - Start completed.
+2025-11-27 22:20:21.827 [Test worker] INFO  com.supp.database.DatabaseFactory - Подключение к базе данных установлено. Пул: 5 соединений
+2025-11-27 22:20:21.852 [Test worker] INFO  com.supp.database.DatabaseFactory - Проверка и создание таблиц базы данных...
+2025-11-27 22:20:22.292 [Test worker] INFO  com.supp.database.DatabaseFactory - Таблицы базы данных готовы
+2025-11-27 22:20:22.292 [Test worker] INFO  c.supp.base.TestDatabaseInitializer - Тестовая база данных инициализирована через DatabaseFactory
+2025-11-27 22:20:22.486 [DefaultDispatcher-worker-1 @coroutine#2] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 3f1aaace-590e-4299-80c3-41242763b3ea)
+2025-11-27 22:20:22.493 [Test worker @coroutine#3] INFO  com.supp.service.AuthService - Попытка регистрации: wrongpass@example.com
+2025-11-27 22:20:22.531 [Test worker @coroutine#3] WARN  com.supp.service.AuthService - Пароль не соответствует политике: [PasswordValidationError(code=CONTAINS_USER_INFO, message=Пароль не должен содержать ваше имя, email или другую персональную информацию)]
+2025-11-27 22:20:22.533 [Test worker @coroutine#3] INFO  com.supp.service.AuthService - Попытка входа: wrongpass@example.com
+2025-11-27 22:20:22.592 [Test worker @coroutine#3] WARN  com.supp.service.AuthService - Пользователь не найден: wrongpass@example.com
+2025-11-27 22:20:22.625 [DefaultDispatcher-worker-1 @coroutine#9] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: dd49238a-923c-4d70-9fdc-e4057d31b803)
+2025-11-27 22:20:22.627 [Test worker @coroutine#10] INFO  com.supp.service.AuthService - Попытка входа: nonexistent@example.com
+2025-11-27 22:20:22.629 [Test worker @coroutine#10] WARN  com.supp.service.AuthService - Пользователь не найден: nonexistent@example.com
+2025-11-27 22:20:22.653 [DefaultDispatcher-worker-1 @coroutine#14] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: ab82fa40-8233-43bf-a9b8-3a23a32f70d5)
+2025-11-27 22:20:22.654 [Test worker @coroutine#15] INFO  com.supp.service.AuthService - Попытка регистрации: logintest@example.com
+2025-11-27 22:20:22.660 [DefaultDispatcher-worker-1 @coroutine#19] INFO  com.supp.repository.UserRepository - Создан пользователь: logintest@example.com (ID: db23f366-1965-4add-ad62-e1b64bc36212)
+2025-11-27 22:20:22.799 [DefaultDispatcher-worker-1 @coroutine#20] INFO  c.supp.repository.PasswordRepository - Создан пароль для пользователя: db23f366-1965-4add-ad62-e1b64bc36212
+2025-11-27 22:20:22.823 [DefaultDispatcher-worker-1 @coroutine#21] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: db23f366-1965-4add-ad62-e1b64bc36212 (ID: a6dbce1b-94c4-4bbd-88da-32413f9a5101)
+2025-11-27 22:20:22.825 [Test worker @coroutine#15] INFO  com.supp.service.AuthService - Успешная регистрация: logintest@example.com
+2025-11-27 22:20:22.839 [Test worker @coroutine#15] INFO  com.supp.service.AuthService - Попытка входа: logintest@example.com
+2025-11-27 22:20:22.906 [DefaultDispatcher-worker-1 @coroutine#25] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: db23f366-1965-4add-ad62-e1b64bc36212 (ID: 2539cb39-9978-4f08-b092-972e2398b19a)
+2025-11-27 22:20:22.908 [Test worker @coroutine#15] INFO  com.supp.service.AuthService - Успешный вход: logintest@example.com
+2025-11-27 22:20:22.928 [DefaultDispatcher-worker-1 @coroutine#28] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 6af5abf8-8b8b-4885-8c6b-8fb82402d882)
+2025-11-27 22:20:22.930 [Test worker @coroutine#29] INFO  com.supp.service.AuthService - Попытка регистрации: weakpass@example.com
+2025-11-27 22:20:22.932 [Test worker @coroutine#29] WARN  com.supp.service.AuthService - Пароль не соответствует политике: [PasswordValidationError(code=MIN_LENGTH, message=Пароль должен содержать минимум 8 символов), PasswordValidationError(code=REQUIRE_UPPERCASE, message=Пароль должен содержать хотя бы одну заглавную букву), PasswordValidationError(code=REQUIRE_NUMBERS, message=Пароль должен содержать хотя бы одну цифру), PasswordValidationError(code=REQUIRE_SPECIAL_CHARS, message=Пароль должен содержать хотя бы один специальный символ (!@#$%^&*()_+-=[]{}|;':",./<>?)), PasswordValidationError(code=CONTAINS_USER_INFO, message=Пароль не должен содержать ваше имя, email или другую персональную информацию)]
+2025-11-27 22:20:22.951 [DefaultDispatcher-worker-1 @coroutine#33] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: d289e4cb-1e1d-4530-bf3c-4947bddc7ac7)
+2025-11-27 22:20:22.953 [Test worker @coroutine#34] INFO  com.supp.service.AuthService - Попытка регистрации: duplicate@example.com
+2025-11-27 22:20:22.955 [DefaultDispatcher-worker-1 @coroutine#38] INFO  com.supp.repository.UserRepository - Создан пользователь: duplicate@example.com (ID: 482499e8-9415-476d-9e66-d97f3e153d0c)
+2025-11-27 22:20:23.014 [DefaultDispatcher-worker-1 @coroutine#39] INFO  c.supp.repository.PasswordRepository - Создан пароль для пользователя: 482499e8-9415-476d-9e66-d97f3e153d0c
+2025-11-27 22:20:23.016 [DefaultDispatcher-worker-1 @coroutine#40] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 482499e8-9415-476d-9e66-d97f3e153d0c (ID: 1114806e-8a87-42f1-8ade-b775b8f4c329)
+2025-11-27 22:20:23.017 [Test worker @coroutine#34] INFO  com.supp.service.AuthService - Успешная регистрация: duplicate@example.com
+2025-11-27 22:20:23.018 [Test worker @coroutine#34] INFO  com.supp.service.AuthService - Попытка регистрации: duplicate@example.com
+2025-11-27 22:20:23.019 [Test worker @coroutine#34] WARN  com.supp.service.AuthService - Email уже зарегистрирован: duplicate@example.com
+2025-11-27 22:20:23.037 [DefaultDispatcher-worker-1 @coroutine#44] INFO  c.s.repository.DepartmentRepository - Создан отдел: Test Department (код: TEST001, ID: 8e9ed0e1-64aa-42b8-8d84-a7324ef1677e)
+2025-11-27 22:20:23.038 [Test worker @coroutine#45] INFO  com.supp.service.AuthService - Попытка регистрации: newuser@example.com
+2025-11-27 22:20:23.041 [DefaultDispatcher-worker-1 @coroutine#49] INFO  com.supp.repository.UserRepository - Создан пользователь: newuser@example.com (ID: 92dd3c05-599c-4546-b2bd-82de5be9b16e)
+2025-11-27 22:20:23.101 [DefaultDispatcher-worker-1 @coroutine#50] INFO  c.supp.repository.PasswordRepository - Создан пароль для пользователя: 92dd3c05-599c-4546-b2bd-82de5be9b16e
+2025-11-27 22:20:23.103 [DefaultDispatcher-worker-1 @coroutine#51] INFO  c.supp.repository.SessionRepository - Создана сессия для пользователя: 92dd3c05-599c-4546-b2bd-82de5be9b16e (ID: 78d7d4b5-6c6a-4be4-869e-dbf98ce4ec25)
+2025-11-27 22:20:23.104 [Test worker @coroutine#45] INFO  com.supp.service.AuthService - Успешная регистрация: newuser@example.com
